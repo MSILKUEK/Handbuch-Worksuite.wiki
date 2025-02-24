@@ -6,5 +6,7 @@ Die Worksuite gibt es als Develop- und Produktivsystem. Im Developsystem werden 
 ![image](https://github.com/user-attachments/assets/6a068b00-3d01-4701-9e22-84f880540f10)
 
 
+Werden im Suchfeld Begriffe eingegeben, wie bspw. Körperpflege, lassen sich Filter setzen:
+![image](https://github.com/user-attachments/assets/0a0d37a0-ceb6-49a1-a8fa-dfdf20463eec)
 
 
